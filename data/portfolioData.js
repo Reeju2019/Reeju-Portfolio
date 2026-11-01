@@ -49,7 +49,7 @@ export const experience = [
     role: "Working Student — Supply Chain Planning (Data & Analytics)",
     organization: "Beiersdorf Shared Services GmbH",
     location: "Hamburg, Germany",
-    period: "Jun 2025 — Present",
+    period: "Jun 2025 — Sept 2026",
     type: "Working student",
     summary:
       "Supports supply planning through analytics, reporting, and maintainable automation for business and technical teams.",
@@ -111,9 +111,9 @@ export const education = {
   institution: "SRH University of Applied Sciences Heidelberg",
   location: "Hamburg, Germany",
   period: "Oct 2024 — Sep 2026",
-  status: "In progress",
-  grade: "1.9 · German grading scale",
-  credits: "87 / 120 ECTS completed",
+  status: "Completed",
+  grade: "2.1 · German grading scale",
+  credits: "120 / 120 ECTS completed",
   thesis:
     "UAGF-GMM: Universal AI Governance Maturity Model and Compliance Scoring Agent",
 };
