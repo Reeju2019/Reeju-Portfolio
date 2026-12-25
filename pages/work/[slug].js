@@ -51,13 +51,16 @@ const CaseStudy = ({ slug }) => {
       </header>
 
       {project.images && (
-        <ul className="shell mt-12 flex snap-x gap-6 overflow-x-auto pb-2" aria-label="Screenshots">
-          {project.images.map((image) => (
-            <li key={image.alt} className="w-56 shrink-0 snap-start sm:w-64">
-              <Image src={image.src} alt={image.alt} className="h-auto w-full rounded-2xl" />
-            </li>
-          ))}
-        </ul>
+        // Focusable, so that the arrow keys can scroll it.
+        <section className="shell mt-12 overflow-x-auto pb-2" aria-label="Screenshots" tabIndex={0}>
+          <ul className="flex gap-6">
+            {project.images.map((image) => (
+              <li key={image.alt} className="w-56 shrink-0 sm:w-64">
+                <Image src={image.src} alt={image.alt} className="h-auto w-full rounded-2xl" />
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
 
       <section className="mt-14 bg-raised" aria-labelledby="flow-title">
