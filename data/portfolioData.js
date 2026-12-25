@@ -135,14 +135,14 @@ export const capabilities = [
   },
   {
     title: "Applied AI",
-    evidence: ["foodvision-ai", "bioinformatics-search", "heart-disease-prediction"],
+    evidence: ["foodvision-ai", "ai-governance-scoring", "bioinformatics-search"],
     description:
       "Developing practical computer-vision, machine-learning, semantic-retrieval, and governance workflows with traceable inputs and useful outputs.",
     skills: ["Scikit-learn", "PyTorch", "Hugging Face", "BLIP-2", "LoRA", "Gemini", "RAG"],
   },
   {
     title: "Full-stack Delivery",
-    evidence: ["foodvision-ai", "heart-disease-prediction"],
+    evidence: ["health-tracker", "daybook", "foodvision-ai"],
     description:
       "Connecting responsive interfaces, backend services, databases, and deployment tooling to make analytical and operational systems usable end to end.",
     skills: ["React", "TypeScript", "Node.js", "PostgreSQL", "MongoDB", "Docker"],

@@ -6,7 +6,8 @@
 
 - TASK-001 - Evidence baseline and project governance
 - TASK-002 - Evidence-led responsive portfolio refresh and release
-- TASK-004 - Case studies, redesign and framework update (in review)
+- TASK-004 - Case studies, redesign and framework update
+- TASK-005 - Case studies for three projects with private source (in review)
 
 ## Active
 
@@ -14,7 +15,7 @@
 
 ## Next Action
 
-Review and merge the TASK-004 pull request, then check the live site once.
+Review and merge the TASK-005 pull request.
 
 ## Verification Status, TASK-004 (2026-12-25)
 
