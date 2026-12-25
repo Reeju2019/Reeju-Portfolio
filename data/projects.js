@@ -3,7 +3,8 @@ import auditReport from "../assets/ai-governance-scoring/report.webp";
 import daybookChat from "../assets/daybook/chat.webp";
 import daybookToday from "../assets/daybook/today.webp";
 import bioSearch from "../assets/bioinformatics-search/search.webp";
-import foodUpload from "../assets/foodvision-ai/upload.webp";
+import foodMeal from "../assets/foodvision-ai/meal.webp";
+import foodToday from "../assets/foodvision-ai/today.webp";
 import heartForm from "../assets/heart-disease-prediction/form.webp";
 import iotDags from "../assets/iot-smoke-detection/dags.webp";
 import iotTraining from "../assets/iot-smoke-detection/training.webp";
@@ -25,9 +26,14 @@ export const projects = [
       "Take a photo of a meal and get an itemised nutrition estimate you can correct. Recognition runs on the phone, and saved meals reach Samsung Health.",
     images: [
       {
-        src: foodUpload,
-        alt: "Upload page with a drop area for a food photo and cards for vision, nutrition and cuisine",
-        caption: "The upload page of the first version, the Python web service.",
+        src: foodToday,
+        alt: "Start screen with a mountain trail for the day's meals, buttons to add a photo, and earlier meals",
+        caption: "The day as a trail from breakfast to dinner, with earlier meals below.",
+      },
+      {
+        src: foodMeal,
+        alt: "A bowl of milk rice with cherries, its calories and nutrients, and two matched foods with editable weights",
+        caption: "A saved meal. Each part names its USDA food, and its weight can be changed.",
       },
     ],
     highlights: [
