@@ -43,7 +43,7 @@ export const projects = [
     highlights: [
       { value: "42 to 8", label: "of 48 bugs: where one model pointed, and what it could prove" },
       { value: "116 to 35", label: "false alarms over five models, once their own test had to fail" },
-      { value: "15 of 48", label: "bugs that no model proved in any way" },
+      { value: "12 of 48", label: "bugs that no model proved in any way" },
     ],
     flow: [
       { title: "Change", detail: "A small Python change, with a bug or as its correct twin" },
@@ -58,7 +58,7 @@ export const projects = [
       },
       {
         title: "What came out",
-        body: "Pointing at a bug is much easier than proving it. When the models saw what their own tests did, three took back many false alarms and mostly kept their proofs. The other two took back everything, also the 20 bugs they had just proven.",
+        body: "Pointing at a bug is much easier than proving it. The best result came from a model that went through two examples before it answered: 23 bugs proven, and 11 pairs without any mistake. When the models saw what their own tests did, three took back many false alarms and mostly kept their proofs. The other two took back everything, also the 20 bugs they had just proven.",
       },
       {
         title: "What was wrong at first",
