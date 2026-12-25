@@ -55,7 +55,7 @@ id: TASK-003
 status: todo
 purpose: Remaining optional enhancements. The dependency migration moved to TASK-004.
 batch_scope:
-  - Add verified project screenshots or stable live demos.
+  - Add a phone screenshot of the FoodVisionAI Android app, and stable live demos.
   - Decide on privacy-conscious analytics.
   - Remove the historical duplicate New folder tree after approval.
 dependencies:
@@ -79,6 +79,7 @@ batch_scope:
   - Correct facts that were out of date after the MSc and the Beiersdorf role ended.
   - Labelled navigation on phones and desktops, and a new home page drawing.
   - Upgrade to Next.js 16 and React 19, and remove unused packages and template images.
+  - A real screenshot with a caption and a longer description for every public project.
 dependencies:
   - TASK-002
 verification:

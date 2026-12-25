@@ -21,6 +21,7 @@ Review and merge the TASK-004 pull request, then check the live site once.
 - Lint, production build and `npm audit` (0 findings): passed
 - All 11 pages plus the 404 page, built with the `/Reeju-Portfolio` prefix: no broken internal links, no horizontal scrolling at 320, 390, 768, 1000 and 1440 px
 - axe accessibility check at 390 and 1440 px: no violations
+- Screenshots in `assets/` were taken by running each project locally with sample or made-up input
 - Not checked: the real GitHub Pages deployment, real phones, and external links
 
 ## Verification Status, TASK-002
