@@ -24,39 +24,39 @@ export const socialLinks = [
 export const impactMetrics = [
   {
     value: "400+",
-    label: "OMP planning instances",
-    detail: "Supported through Python and REST API automation.",
+    label: "OMP planning instances supported",
+    detail: "Through Python and REST API automation.",
   },
   {
     value: "400MB+",
-    label: "Optimization logs analyzed",
+    label: "of optimization logs analyzed",
     detail: "Converted into structured, reviewable failure signals.",
   },
   {
     value: "5×",
-    label: "Faster debugging",
-    detail: "Achieved through automated log analysis.",
+    label: "faster debugging",
+    detail: "Through automated log analysis.",
   },
   {
     value: "20%",
-    label: "Debugging efficiency",
-    detail: "Improved at profile level through structured issue classification.",
+    label: "better debugging efficiency",
+    detail: "At profile level, through structured issue classification.",
   },
 ];
 
 export const experience = [
   {
-    role: "Working Student — Supply Chain Planning (Data & Analytics)",
+    role: "Working Student, Supply Chain Planning (Data & Analytics)",
     organization: "Beiersdorf Shared Services GmbH",
     location: "Hamburg, Germany",
-    period: "Jun 2025 — Sept 2026",
+    period: "Jun 2025 to Sep 2026",
     type: "Working student",
     summary:
-      "Supports supply planning through analytics, reporting, and maintainable automation for business and technical teams.",
+      "Supported supply planning through analytics, reporting, and maintainable automation for business and technical teams.",
     highlights: [
-      "Translates cross-functional requirements into Python- and REST-API-based workflows.",
-      "Builds structured reporting and rule-based classifications that make complex system behavior easier to diagnose.",
-      "Coordinates testing, troubleshooting, and continuous improvement with planning and technical stakeholders.",
+      "Translated cross-functional requirements into Python- and REST-API-based workflows.",
+      "Built structured reporting and rule-based classifications that make complex system behavior easier to diagnose.",
+      "Coordinated testing, troubleshooting, and continuous improvement with planning and technical stakeholders.",
     ],
     technologies: ["Python", "SQL", "REST APIs", "FastAPI", "SQLite", "CSV", "JSON"],
   },
@@ -64,7 +64,7 @@ export const experience = [
     role: "Junior Data Analyst",
     organization: "Chanak Analytics",
     location: "Kolkata, India",
-    period: "Oct 2022 — Jan 2024",
+    period: "Oct 2022 to Jan 2024",
     type: "Full-time",
     summary:
       "Combined data analysis, recurring reporting, and operational support to make customer and business trends easier to act on.",
@@ -79,7 +79,7 @@ export const experience = [
     role: "Application Developer",
     organization: "WebIdea Solution LLP",
     location: "Kolkata, India",
-    period: "Dec 2021 — Sep 2022",
+    period: "Dec 2021 to Sep 2022",
     type: "Full-time",
     summary:
       "Delivered responsive business applications and API-connected workflows for international client teams.",
@@ -94,7 +94,7 @@ export const experience = [
     role: "Full Stack Developer Intern",
     organization: "Chanak Analytics",
     location: "Kolkata, India",
-    period: "Apr 2021 — Oct 2021",
+    period: "Apr 2021 to Oct 2021",
     type: "Internship",
     summary:
       "Supported business-facing web applications across frontend, backend, database, and API-integration work.",
@@ -110,7 +110,7 @@ export const education = {
   degree: "M.Sc. Applied Data Science and Analytics",
   institution: "SRH University of Applied Sciences Heidelberg",
   location: "Hamburg, Germany",
-  period: "Oct 2024 — Sep 2026",
+  period: "Oct 2024 to Sep 2026",
   status: "Completed",
   grade: "2.1 · German grading scale",
   credits: "120 / 120 ECTS completed",
@@ -121,28 +121,28 @@ export const education = {
 export const capabilities = [
   {
     title: "Data Engineering & Analytics",
-    eyebrow: "Reliable data products",
+    evidence: ["restaurant-elt-pipeline", "iot-smoke-detection"],
     description:
       "Designing ingestion, transformation, validation, warehouse, and reporting workflows that turn fragmented operational data into business-ready information.",
     skills: ["Python", "SQL", "Pandas", "Dagster", "DuckDB", "Power BI", "Tableau"],
   },
   {
     title: "Automation & APIs",
-    eyebrow: "Repeatable operations",
+    evidence: ["iot-smoke-detection", "bioinformatics-search"],
     description:
       "Building bounded workflows for API orchestration, monitoring, classification, and reporting so complex processes are easier to run and diagnose.",
     skills: ["FastAPI", "Flask", "REST APIs", "SQLite", "Workflow automation", "Structured logging"],
   },
   {
     title: "Applied AI",
-    eyebrow: "Models in context",
+    evidence: ["foodvision-ai", "bioinformatics-search", "heart-disease-prediction"],
     description:
       "Developing practical computer-vision, machine-learning, semantic-retrieval, and governance workflows with traceable inputs and useful outputs.",
-    skills: ["Scikit-learn", "PyTorch", "Hugging Face", "BLIP-2", "LoRA", "RAG"],
+    skills: ["Scikit-learn", "PyTorch", "Hugging Face", "BLIP-2", "LoRA", "Gemini", "RAG"],
   },
   {
     title: "Full-stack Delivery",
-    eyebrow: "From workflow to interface",
+    evidence: ["foodvision-ai", "heart-disease-prediction"],
     description:
       "Connecting responsive interfaces, backend services, databases, and deployment tooling to make analytical and operational systems usable end to end.",
     skills: ["React", "TypeScript", "Node.js", "PostgreSQL", "MongoDB", "Docker"],
@@ -165,45 +165,6 @@ export const skillGroups = [
   {
     title: "Applications & delivery",
     skills: ["React", "TypeScript", "Node.js", "Flask", "PostgreSQL", "MongoDB", "Docker", "Git"],
-  },
-];
-
-export const projects = [
-  {
-    title: "FoodVisionAI",
-    category: "Computer vision · Applied AI",
-    description:
-      "A three-stage food-image analysis pipeline that detects ingredients with BLIP-2 and LoRA, identifies dishes with Gemini, and estimates nutrition with USDA data through FastAPI.",
-    repository: "https://github.com/Reeju2019/FoodVisionAI",
-    tech: ["Python", "BLIP-2", "LoRA", "PyTorch", "Gemini", "FastAPI"],
-    stat: "3-stage AI pipeline",
-  },
-  {
-    title: "Restaurant ELT Pipeline",
-    category: "Data engineering · Analytics engineering",
-    description:
-      "A Dagster-orchestrated ELT pipeline that ingests CSV and Azure data into DuckDB, then transforms it through Bronze, Silver, and Gold layers into business-ready marts.",
-    repository: "https://github.com/Reeju2019/Resturant_ELT_Pipeline",
-    tech: ["Python", "SQL", "Dagster", "DuckDB", "Pandas", "Azure"],
-    stat: "Bronze → Silver → Gold",
-  },
-  {
-    title: "IoT Smoke Detection Data Pipeline",
-    category: "Data engineering · MLOps",
-    description:
-      "An end-to-end pipeline for simulated sensor streams, anomaly detection, smoke prediction, scheduled batch processing, persistence, APIs, and operational monitoring.",
-    repository: "https://github.com/Reeju2019/Data_Pipeline_IOT_Smoke_Detection",
-    tech: ["Python", "Kafka", "Airflow", "Scikit-learn", "PostgreSQL", "Docker"],
-    stat: "Streaming + batch workflows",
-  },
-  {
-    title: "Heart Disease Prediction Web Application",
-    category: "Machine learning · Model delivery",
-    description:
-      "A responsive Flask application that serves a trained heart-disease classification model through a structured input and prediction workflow, with Docker and Sphinx support.",
-    repository: "https://github.com/Reeju2019/Python-final-project",
-    tech: ["Python", "Flask", "Machine learning", "Docker", "Sphinx"],
-    stat: "Containerized inference",
   },
 ];
 
@@ -232,7 +193,7 @@ export const credentials = {
   ],
   recognition: [
     {
-      title: "Fourth place — Intelligent Invoice Extraction Hackathon",
+      title: "Fourth place, Intelligent Invoice Extraction Hackathon",
       organization: "ChefTreff",
       year: 2025,
       description:

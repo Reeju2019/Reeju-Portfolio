@@ -6,6 +6,7 @@
 
 - TASK-001 - Evidence baseline and project governance
 - TASK-002 - Evidence-led responsive portfolio refresh and release
+- TASK-004 - Case studies, redesign and framework update (in review)
 
 ## Active
 
@@ -13,9 +14,16 @@
 
 ## Next Action
 
-Review and merge draft PR #1. Select TASK-003 only when a separate modernization or media-enhancement batch is approved.
+Review and merge the TASK-004 pull request, then check the live site once.
 
-## Verification Status
+## Verification Status, TASK-004 (2026-12-25)
+
+- Lint, production build and `npm audit` (0 findings): passed
+- All 11 pages plus the 404 page, built with the `/Reeju-Portfolio` prefix: no broken internal links, no horizontal scrolling at 320, 390, 768, 1000 and 1440 px
+- axe accessibility check at 390 and 1440 px: no violations
+- Not checked: the real GitHub Pages deployment, real phones, and external links
+
+## Verification Status, TASK-002
 
 - Repository inspection: passed
 - Evidence reconciliation: passed with user confirmation

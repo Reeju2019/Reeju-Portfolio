@@ -1,8 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  swcMinify: true,
-  output: "export"
-}
+  output: "export",
+  // GitHub Pages opens /work/ as a folder, so every page needs its own index.html.
+  trailingSlash: true,
+  images: { unoptimized: true },
+};
 
-module.exports = nextConfig
+module.exports = nextConfig;

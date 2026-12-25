@@ -26,14 +26,14 @@ resolution: Publish only Hamburg, email, LinkedIn, and GitHub. Exclude private e
 
 ```yaml
 id: ISSUE-003
-status: open
+status: resolved
 severity: high
 area: dependencies
 details: The site uses Next.js 13.4 and an older dependency set. On 2026-08-16, `npm audit --omit=dev` reported 12 production dependency findings (3 moderate, 8 high, 1 critical), including the pinned Next.js line and transitive build tooling. The static GitHub Pages export has no long-running Next.js server, which limits exposure to several server-only advisories but does not remove the need to upgrade.
 references:
   - SPECS: Compatibility and Migration
   - TASK-003
-resolution: Preserve the current stack for TASK-002 as scoped; do not apply an unreviewed forced upgrade. Upgrade Next.js and audit the dependency graph in a separate migration batch.
+resolution: TASK-004 moved to Next.js 16 and React 19 and removed packages the site no longer used. npm audit reports no findings.
 ```
 
 ```yaml
@@ -58,4 +58,13 @@ references:
   - SPECS: Testing Strategy
   - TASK-002
 resolution: Regenerated the lock metadata with the existing declared dependency ranges, then confirmed a clean `npm ci` succeeds. No package.json dependency range was changed.
+```
+
+```yaml
+id: ISSUE-006
+status: open
+severity: low
+area: unused images
+details: public/t-avt-1.png and public/t-avt-1.jpeg.jpg show a real person, and public/logo_new.svg is the owner's name. No page uses them, but they are still published.
+resolution: Kept until the owner decides. The unused template images were removed.
 ```

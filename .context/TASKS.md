@@ -53,10 +53,9 @@ verification:
 ```yaml
 id: TASK-003
 status: todo
-purpose: Perform optional post-release modernization and media enhancements.
+purpose: Remaining optional enhancements. The dependency migration moved to TASK-004.
 batch_scope:
   - Add verified project screenshots or stable live demos.
-  - Upgrade Next.js and dependencies in a dedicated migration.
   - Decide on privacy-conscious analytics.
   - Remove the historical duplicate New folder tree after approval.
 dependencies:
@@ -67,4 +66,22 @@ references:
   - ROADMAP: M4
 verification:
   - To be defined when selected.
+```
+
+```yaml
+id: TASK-004
+status: done
+purpose: Add recent public projects as case studies, redesign the pages, and update the framework.
+batch_scope:
+  - One statically generated case study per project at /work/<slug>, from data/projects.js.
+  - Rewrite FoodVisionAI for its 2026 Android app and add Bioinformatics Semantic Search.
+  - State team roles, and correct project claims against the repositories.
+  - Correct facts that were out of date after the MSc and the Beiersdorf role ended.
+  - Labelled navigation on phones and desktops, and a new home page drawing.
+  - Upgrade to Next.js 16 and React 19, and remove unused packages and template images.
+dependencies:
+  - TASK-002
+verification:
+  - npm run lint, npm run build, npm audit
+  - Build with the GitHub Pages prefix, crawl every link, and check for overflow and accessibility problems
 ```

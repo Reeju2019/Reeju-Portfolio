@@ -6,11 +6,10 @@ Refresh the existing portfolio within its current Next.js Pages Router architect
 
 ## Technical Stack
 
-- Next.js 13.4 Pages Router
-- React 18
+- Next.js 16 Pages Router
+- React 19
 - JavaScript and JSX
 - Tailwind CSS 3
-- Framer Motion
 - React Icons
 - Static export through `next.config.js`
 - npm with the existing `package-lock.json`
@@ -28,7 +27,8 @@ Refresh the existing portfolio within its current Next.js Pages Router architect
 - `/` - hero and professional positioning
 - `/about` - experience, impact, education, and selected skills
 - `/services` - capabilities
-- `/work` - selected public projects
+- `/work` - all projects
+- `/work/<slug>` - one case study per project, from `data/projects.js`
 - `/credentials` - education, certification, publications, and recognition
 - `/contact` - direct contact and professional profiles
 
@@ -57,7 +57,7 @@ The site is entirely client-rendered and statically exported. It has no API depe
 ### Header and Navigation
 
 - Header uses the existing logo/name treatment, approved social links, and a compact responsive layout.
-- Desktop navigation is a vertical rail; mobile navigation is a bottom dock.
+- Desktop navigation is in the header; mobile navigation is a labelled bottom dock.
 - Every nav link has an accessible label and `aria-current` on the active route.
 - Navigation does not include testimonials.
 
@@ -107,7 +107,7 @@ No database. Portfolio content is a static JavaScript module with these conceptu
 
 ## Validation Rules
 
-- Every project URL must start with `https://github.com/Reeju2019/` and reference a public repository.
+- Every project URL must reference a public repository that Reeju owns or committed to. Team projects state the role.
 - No text may contain placeholder terms such as `Lorem ipsum`, `Jane Doe`, or generic social hosts.
 - No phone-number or street-address string may appear in source-controlled site content.
 - Images that communicate content require non-empty alt text; decorative images use empty alt text intentionally.

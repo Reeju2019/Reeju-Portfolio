@@ -55,3 +55,11 @@ Repositories with minimal or template READMEs or unclear ownership should not be
 - The original lockfile required npm metadata reconciliation before GitHub's clean-install command could succeed; after synchronization, `npm ci`, lint, and the static build all pass.
 - The export contains exactly one semantic `main` and no form on each of the six intended content routes.
 - The current audit findings require a dedicated dependency migration; `npm audit fix --force` is intentionally excluded from this content-and-layout batch because it would change the framework line without focused regression testing.
+
+## TASK-004 Learnings
+
+- Check project claims against code, not only the README. In the IoT project PostgreSQL only holds Airflow's own data, so it is no longer described as the store for readings.
+- FoodVisionAI's README withdrew its earlier accuracy figures. Do not bring them back.
+- `trailingSlash: true` is needed because `/work` is both a page and a folder of case studies on GitHub Pages.
+- The deploy workflow injects `basePath` into `next.config.js`, so that file must keep the `const nextConfig = {...}; module.exports = nextConfig` form.
+- Plain `<link>` and `<img>` addresses do not get the prefix. Use imported images with `next/image`.
