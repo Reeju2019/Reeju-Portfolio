@@ -31,7 +31,7 @@ const ProjectRow = ({ project, headingLevel: Heading = "h2" }) => (
       ) : (
         <div className="grid gap-6 sm:grid-cols-2 sm:items-center">
           <p className="text-sm">
-            <span className="block text-4xl font-semibold tracking-tight text-white sm:text-5xl">
+            <span className="block text-4xl font-semibold tracking-tight text-white">
               {project.highlights[0].value}
             </span>
             <span className="mt-2 block">{project.highlights[0].label}</span>
