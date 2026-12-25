@@ -9,12 +9,76 @@ import heartForm from "../assets/heart-disease-prediction/form.webp";
 import iotDags from "../assets/iot-smoke-detection/dags.webp";
 import iotTraining from "../assets/iot-smoke-detection/training.webp";
 import eltLineage from "../assets/restaurant-elt-pipeline/lineage.webp";
+import provenAnswer from "../assets/provenbugs/answer.webp";
+import provenBars from "../assets/provenbugs/bars.webp";
 import reader from "../assets/health-tracker/reader.png";
 import today from "../assets/health-tracker/today.png";
 
 // Every claim here must be supported by the project's own repository.
 // `repository` is optional: leave it out for a project whose source is private.
+// `demo` links to a page in public/.
 export const projects = [
+  {
+    slug: "provenbugs",
+    title: "provenbugs",
+    kind: "Open source benchmark for AI code reviewers",
+    year: "2026",
+    role: "Sole developer",
+    featured: true,
+    summary:
+      "Can an AI model that says “this is a bug” prove it? Five open models reviewed 48 code changes, and only findings with a working test counted.",
+    images: [
+      {
+        src: provenBars,
+        alt: "Bars for proven bugs, false alarms and solved pairs of several models, each with its range",
+        caption: "Each model was asked in three ways. The thin lines show how far off a score may be.",
+      },
+      {
+        src: provenAnswer,
+        alt: "The same function with a bug and without it, and below each a model's comment and its test",
+        caption: "Every answer can be opened. Here the model points at the right line, but its test asks for the wrong number of pages.",
+      },
+    ],
+    demo: { label: "Open the results", path: "/provenbugs/index.html" },
+    highlights: [
+      { value: "42 to 8", label: "of 48 bugs: where one model pointed, and what it could prove" },
+      { value: "116 to 35", label: "false alarms over five models, once their own test had to fail" },
+      { value: "15 of 48", label: "bugs that no model proved in any way" },
+    ],
+    flow: [
+      { title: "Change", detail: "A small Python change, with a bug or as its correct twin" },
+      { title: "Review", detail: "A model names the line, the problem, and a test that shows it" },
+      { title: "Sandbox", detail: "The test runs on both versions, without network or rights" },
+      { title: "Score", detail: "It counts if it fails with the bug and passes without it" },
+    ],
+    sections: [
+      {
+        title: "The problem",
+        body: "AI reviewers sound sure even when they are wrong, and some benchmarks ask another AI to judge them. Here a finding has to prove itself: its own test must fail because of the bug and pass on a correct twin that looks almost the same.",
+      },
+      {
+        title: "What came out",
+        body: "Pointing at a bug is much easier than proving it. When the models saw what their own tests did, three took back many false alarms and mostly kept their proofs. The other two took back everything, also the 20 bugs they had just proven.",
+      },
+      {
+        title: "What was wrong at first",
+        body: "The first version did not count correct tests in the usual pytest style. A perfect reviewer who wrote its tests that way would have scored zero. A second look at the draft found this. Now a made-up perfect reviewer has to solve all 48 pairs in the project’s own tests, and reviewers that understand nothing have to solve none.",
+      },
+      {
+        title: "Also a tool",
+        body: "The same check works on your own code. One command lets a model on your computer review a branch, and hides every finding whose test does not fail.",
+      },
+    ],
+    decisions: [
+      "No AI judges another AI. Scores come from running tests, so the same answers always get the same score.",
+      "A test must also work on copies of the code that are written differently, so a lucky or copied test does not count.",
+      "Only free, open models that run on an ordinary computer. No key, no cost, and no code leaves the machine.",
+    ],
+    limits:
+      "48 short Python changes with textbook bugs are few, so close scores mean nothing. The one question fixed in advance, whether self-correction solves more pairs, has no clear answer yet.",
+    tech: ["Python", "Ollama", "Docker", "pytest", "GitHub Actions", "Statistics"],
+    repository: "https://github.com/Reeju2019/provenbugs",
+  },
   {
     slug: "foodvision-ai",
     title: "FoodVisionAI",
@@ -118,6 +182,60 @@ export const projects = [
     limits:
       "Android only. The PDF reader shows pages as pictures, without text search, and backups do not include PDFs.",
     tech: ["React", "TypeScript", "Vite", "Capacitor", "PDF.js", "Android"],
+  },
+  {
+    slug: "daybook",
+    title: "Daybook",
+    kind: "Private planner for Android",
+    year: "2026",
+    role: "Sole developer",
+    featured: true,
+    summary:
+      "A planner that fits tasks, habits and appointments into the free time that is really there, and replans the day after a short night.",
+    images: [
+      {
+        src: daybookToday,
+        alt: "Today screen with a mountain trail, the next task and a list",
+        caption: "Today, with made-up tasks. Each finished task moves the hiker up the trail.",
+      },
+      {
+        src: daybookChat,
+        alt: "Chat in which an expense is corrected and a reminder is added",
+        caption: "Plain sentences become expenses, tasks and reminders.",
+      },
+    ],
+    highlights: [
+      { value: "AES-256", label: "encryption on the device before anything syncs" },
+      { value: "0", label: "ads, trackers or paid services" },
+    ],
+    flow: [
+      { title: "Say it", detail: "Type a task in plain words and check the preview" },
+      { title: "Rules first", detail: "Built-in rules read it, and an optional AI on the phone helps with the rest" },
+      { title: "Plan", detail: "Tasks go into free time around appointments and sleep" },
+      { title: "Learn", detail: "Later plans use how long things really took" },
+    ],
+    sections: [
+      {
+        title: "The problem",
+        body: "Tasks, habits, appointments and sleep usually live in different apps, so no single one can say what fits into today.",
+      },
+      {
+        title: "The approach",
+        body: "Everything is stored on the phone and works offline. The web app and the Android app share one TypeScript core, and Kotlin code adds reminders, a widget and Health Connect data.",
+      },
+      {
+        title: "Talking to it",
+        body: "A sentence such as “spent 12 euro at Musterladen” becomes an expense to check, and “no, it was 14” corrects it. Additions can be undone with one tap, and money is only saved after the person agrees.",
+      },
+    ],
+    decisions: [
+      "The AI model is optional and runs on the phone. Dates and sums always come from code, not from the model.",
+      "Missing watch data counts as unknown, never as zero.",
+      "The sync server only stores encrypted records, and the key stays on the devices.",
+    ],
+    limits:
+      "Built for one person. The Android app is in use, but syncing through a deployed server has not been tested yet.",
+    tech: ["TypeScript", "React", "Capacitor", "Kotlin", "IndexedDB", "Cloudflare Workers", "Health Connect"],
   },
   {
     slug: "ai-governance-scoring",
@@ -280,59 +398,6 @@ export const projects = [
       "The sensor stream is simulated from a public Kaggle dataset. It has not run with real devices.",
     tech: ["Python", "Kafka", "Airflow", "Spark", "Scikit-learn", "Flask", "Prometheus", "Docker"],
     repository: "https://github.com/Reeju2019/Data_Pipeline_IOT_Smoke_Detection",
-  },
-  {
-    slug: "daybook",
-    title: "Daybook",
-    kind: "Private planner for Android",
-    year: "2026",
-    role: "Sole developer",
-    summary:
-      "A planner that fits tasks, habits and appointments into the free time that is really there, and replans the day after a short night.",
-    images: [
-      {
-        src: daybookToday,
-        alt: "Today screen with a mountain trail, the next task and a list",
-        caption: "Today, with made-up tasks. Each finished task moves the hiker up the trail.",
-      },
-      {
-        src: daybookChat,
-        alt: "Chat in which an expense is corrected and a reminder is added",
-        caption: "Plain sentences become expenses, tasks and reminders.",
-      },
-    ],
-    highlights: [
-      { value: "AES-256", label: "encryption on the device before anything syncs" },
-      { value: "0", label: "ads, trackers or paid services" },
-    ],
-    flow: [
-      { title: "Say it", detail: "Type a task in plain words and check the preview" },
-      { title: "Rules first", detail: "Built-in rules read it, and an optional AI on the phone helps with the rest" },
-      { title: "Plan", detail: "Tasks go into free time around appointments and sleep" },
-      { title: "Learn", detail: "Later plans use how long things really took" },
-    ],
-    sections: [
-      {
-        title: "The problem",
-        body: "Tasks, habits, appointments and sleep usually live in different apps, so no single one can say what fits into today.",
-      },
-      {
-        title: "The approach",
-        body: "Everything is stored on the phone and works offline. The web app and the Android app share one TypeScript core, and Kotlin code adds reminders, a widget and Health Connect data.",
-      },
-      {
-        title: "Talking to it",
-        body: "A sentence such as “spent 12 euro at Musterladen” becomes an expense to check, and “no, it was 14” corrects it. Additions can be undone with one tap, and money is only saved after the person agrees.",
-      },
-    ],
-    decisions: [
-      "The AI model is optional and runs on the phone. Dates and sums always come from code, not from the model.",
-      "Missing watch data counts as unknown, never as zero.",
-      "The sync server only stores encrypted records, and the key stays on the devices.",
-    ],
-    limits:
-      "Built for one person. The Android app is in use, but syncing through a deployed server has not been tested yet.",
-    tech: ["TypeScript", "React", "Capacitor", "Kotlin", "IndexedDB", "Cloudflare Workers", "Health Connect"],
   },
   {
     slug: "bioinformatics-search",

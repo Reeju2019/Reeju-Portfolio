@@ -8,6 +8,7 @@
 - TASK-002 - Evidence-led responsive portfolio refresh and release
 - TASK-004 - Case studies, redesign and framework update
 - TASK-005 - Case studies for three projects with private source
+- TASK-006 - provenbugs with its results page, and Daybook on the home page
 
 ## Active
 
@@ -16,6 +17,14 @@
 ## Next Action
 
 None planned.
+
+## Verification Status, TASK-006 (2026-12-25)
+
+- Lint and production build: passed
+- All pages and the results page, built with the `/Reeju-Portfolio` prefix: no broken internal links, no horizontal scrolling at 320, 390, 768, 1000 and 1440 px
+- axe accessibility check at 390 and 1440 px: no violations
+- Numbers on the case study: compared with `results/REPORT.md` in the provenbugs repository
+- Not checked: the real GitHub Pages deployment, real phones, and external links
 
 ## Verification Status, TASK-004 (2026-12-25)
 

@@ -135,10 +135,10 @@ export const capabilities = [
   },
   {
     title: "Applied AI",
-    evidence: ["foodvision-ai", "ai-governance-scoring", "bioinformatics-search"],
+    evidence: ["provenbugs", "foodvision-ai", "ai-governance-scoring", "bioinformatics-search"],
     description:
       "Developing practical computer-vision, machine-learning, semantic-retrieval, and governance workflows with traceable inputs and useful outputs.",
-    skills: ["Scikit-learn", "PyTorch", "Hugging Face", "BLIP-2", "LoRA", "Gemini", "RAG"],
+    skills: ["Scikit-learn", "PyTorch", "Hugging Face", "BLIP-2", "LoRA", "Gemini", "RAG", "Ollama", "LLM evaluation"],
   },
   {
     title: "Full-stack Delivery",
