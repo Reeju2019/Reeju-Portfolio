@@ -49,7 +49,7 @@ The current site is visually distinctive but difficult to use on smaller or shor
 - Evidence-led hero with a concise professional summary and primary calls to action.
 - About page with professional timeline, education, selected capabilities, and confirmed outcome metrics.
 - Capabilities page covering data engineering, automation and APIs, applied AI, and full-stack delivery.
-- Work page featuring FoodVisionAI, Restaurant ELT Pipeline, IoT Smoke Detection Data Pipeline, and Heart Disease Prediction Web Application.
+- Work page and case studies for FoodVisionAI, Restaurant ELT Pipeline, IoT Smoke Detection Pipeline, Bioinformatics Semantic Search, and Heart Disease Prediction.
 - Credentials page for the current MSc, Google Data Analytics certificate, publications, and documented recognition.
 - Contact page with email, LinkedIn, and GitHub only.
 - Site-specific metadata and a social preview when a valid asset is available.
@@ -73,7 +73,7 @@ Source priority is:
 3. `Reeju_B_Resume_FullStack_Data_AI_Engineer.docx` as corroborating evidence.
 4. `Profile.pdf` as historical context only.
 
-Confirmed professional values include 400+ OMP instances, 400MB+ optimization logs, 5x faster debugging, 20% improved profile-level debugging efficiency, MSc dates October 2024 to September 2026, and current grade 1.9. Employer work may be summarized at this confirmed aggregate level but private employer projects must not appear in the public project gallery.
+Confirmed professional values include 400+ OMP instances, 400MB+ optimization logs, 5x faster debugging, 20% improved profile-level debugging efficiency, MSc dates October 2024 to September 2026, and final grade 2.1 (updated by the owner on 2026-11-01). Employer work may be summarized at this confirmed aggregate level but private employer projects must not appear in the public project gallery.
 
 Approved public contact fields are Hamburg, Germany; `reeju.gr@gmail.com`; LinkedIn; and GitHub. Phone number and street address are prohibited from the site.
 
@@ -114,7 +114,7 @@ Approved public contact fields are Hamburg, Germany; `reeju.gr@gmail.com`; Linke
 
 ## Constraints
 
-- Existing Next.js 13.4 Pages Router and static export.
+- Next.js Pages Router and static export.
 - Existing package manager and lockfile.
 - Existing GitHub repository and GitHub Pages URL.
 - No external employer research for portfolio content.

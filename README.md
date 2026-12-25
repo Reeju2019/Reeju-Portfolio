@@ -7,19 +7,27 @@ Live site: [reeju2019.github.io/Reeju-Portfolio](https://reeju2019.github.io/Ree
 ## Stack
 
 - Next.js Pages Router with static export
-- React, Tailwind CSS, and Framer Motion
+- React and Tailwind CSS, with animation in plain CSS
 - GitHub Pages deployment through GitHub Actions
 
 ## Routes
 
 - `/` — positioning and confirmed impact
 - `/about` — experience, education, and skills
-- `/services` — demonstrated capabilities
-- `/work` — selected public GitHub projects
+- `/services` — skills, each linked to projects that show them
+- `/work` — all projects
+- `/work/<project>` — one case study per project
 - `/credentials` — certification, publications, and recognition
 - `/contact` — approved public contact channels
 
+## Change the content
+
+- Profile, experience, education and credentials: `data/portfolioData.js`
+- Projects and case studies: `data/projects.js`. Add an entry and its page is created from it. Leave out `repository` when the source is private, and add `images` (imported files with `src` and `alt`) to show screenshots.
+
 ## Local development
+
+Needs Node.js 20.9 or later.
 
 ```bash
 npm ci
