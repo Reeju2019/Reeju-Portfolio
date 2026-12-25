@@ -100,3 +100,19 @@ verification:
   - npm run lint, npm run build
   - Build with the GitHub Pages prefix, crawl every link, and check for overflow and accessibility problems
 ```
+
+```yaml
+id: TASK-006
+status: done
+purpose: Add provenbugs with its results page, and show Daybook on the home page.
+batch_scope:
+  - Case study for the open source benchmark, with numbers taken from results/REPORT.md in its repository.
+  - The generated results page at /provenbugs/index.html, and a `demo` button on the case study.
+  - Daybook becomes a featured project. Its page is unchanged, and its source stays private.
+dependencies:
+  - TASK-005
+verification:
+  - npm run lint, npm run build
+  - Build with the GitHub Pages prefix, crawl every link, and check for overflow and accessibility problems
+  - Compare every number with results/REPORT.md
+```

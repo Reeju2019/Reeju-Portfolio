@@ -23,7 +23,8 @@ Live site: [reeju2019.github.io/Reeju-Portfolio](https://reeju2019.github.io/Ree
 ## Change the content
 
 - Profile, experience, education and credentials: `data/portfolioData.js`
-- Projects and case studies: `data/projects.js`. Add an entry and its page is created from it. Leave out `repository` when the source is private, and add `images` (imported files with `src` and `alt`) to show screenshots.
+- Projects and case studies: `data/projects.js`. Add an entry and its page is created from it. Leave out `repository` when the source is private, and add `images` (imported files with `src` and `alt`) to show screenshots. `demo` adds a button to a page in `public/`.
+- Results page of provenbugs: `public/provenbugs/index.html` is generated. To renew it, run `provenbugs site results/*.jsonl --output <this file>` in the [provenbugs repository](https://github.com/Reeju2019/provenbugs).
 
 ## Local development
 

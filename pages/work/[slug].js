@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { useRouter } from "next/router";
 import { BsArrowUpRight, BsGithub } from "react-icons/bs";
 import { HiArrowLeft, HiArrowRight } from "react-icons/hi2";
 
@@ -9,6 +10,7 @@ import TagList from "../../components/TagList";
 import { getProject, projects } from "../../data/projects";
 
 const CaseStudy = ({ slug }) => {
+  const { basePath } = useRouter();
   const project = getProject(slug);
   const next = projects[(projects.indexOf(project) + 1) % projects.length];
 
@@ -35,19 +37,28 @@ const CaseStudy = ({ slug }) => {
             </div>
           ))}
         </dl>
-        {project.repository && (
-          <a
-            href={project.repository}
-            target="_blank"
-            rel="noreferrer"
-            className="button-secondary mt-8"
-          >
-            <BsGithub aria-hidden="true" />
-            Source on GitHub
-            <BsArrowUpRight className="text-sm" aria-hidden="true" />
-            <span className="sr-only">(opens in a new tab)</span>
-          </a>
-        )}
+        <div className="mt-8 flex flex-wrap gap-3 empty:hidden">
+          {project.demo && (
+            // Not a Next.js page but a file in public/, so it needs a normal link.
+            <a href={`${basePath}${project.demo.path}`} className="button-primary">
+              {project.demo.label}
+              <HiArrowRight aria-hidden="true" />
+            </a>
+          )}
+          {project.repository && (
+            <a
+              href={project.repository}
+              target="_blank"
+              rel="noreferrer"
+              className="button-secondary"
+            >
+              <BsGithub aria-hidden="true" />
+              Source on GitHub
+              <BsArrowUpRight className="text-sm" aria-hidden="true" />
+              <span className="sr-only">(opens in a new tab)</span>
+            </a>
+          )}
+        </div>
       </header>
 
       {project.images && <Screenshots images={project.images} />}
