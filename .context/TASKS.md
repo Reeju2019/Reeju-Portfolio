@@ -86,3 +86,17 @@ verification:
   - npm run lint, npm run build, npm audit
   - Build with the GitHub Pages prefix, crawl every link, and check for overflow and accessibility problems
 ```
+
+```yaml
+id: TASK-005
+status: done
+purpose: Add Health tracker, AI Governance Scoring and Daybook, whose source is private.
+batch_scope:
+  - Case studies with screenshots of made-up data only. The owner approved showing them on 2026-12-25.
+  - No repository link, and no private source or internal detail.
+dependencies:
+  - TASK-004
+verification:
+  - npm run lint, npm run build
+  - Build with the GitHub Pages prefix, crawl every link, and check for overflow and accessibility problems
+```
