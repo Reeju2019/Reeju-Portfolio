@@ -55,7 +55,7 @@ id: TASK-003
 status: todo
 purpose: Remaining optional enhancements. The dependency migration moved to TASK-004.
 batch_scope:
-  - Add a phone screenshot of the FoodVisionAI Android app, and stable live demos.
+  - Add stable live demos.
   - Decide on privacy-conscious analytics.
   - Remove the historical duplicate New folder tree after approval.
 dependencies:
